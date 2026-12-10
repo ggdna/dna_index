@@ -13,5 +13,4 @@ build
 .gg/publish_state.json
 
 # dna_index
-/doc/*/guides/
-/doc/*/templates/
+/doc/
